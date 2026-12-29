@@ -1,6 +1,6 @@
 # Deployment guide — Streamlit Community Cloud
 
-**Current status: not deployed.** Deployment is blocked in the build environment because no GitHub remote push credentials or Streamlit Community Cloud account are available here. Everything needed to deploy is in the repository; follow the steps below to publish it. Replace the placeholders in the README once the app is live.
+**Current status: deployed** at <https://customer-cohort-retention-lifetime-value-analytics-app-magu3eh.streamlit.app/> (Streamlit Community Cloud, main file path `app.py`). The steps below remain as a reference for redeploying or recreating the app, followed by the post-deploy smoke checklist. The demo video is the only remaining guideline deliverable.
 
 ---
 
@@ -64,13 +64,10 @@ Verify the repository contains:
 
 `.github/workflows/tests.yml` runs `pytest` on every push and pull request to `main`. It does not require the raw archive or network access. If you rename the branch, update the workflow trigger.
 
-## Step 5 — Update placeholders
+## Step 5 — Post-deploy checks
 
-After deploying, update in `README.md`:
-
-- `https://customer-cohort-ltv.streamlit.app` placeholder under **Live app**;
-- demo video URL under **Demo video** once recorded;
-- repository URLs if you use a different name.
+- **App visibility:** make sure the app is public on Streamlit Community Cloud (`Share` → make app public / workspace access) so reviewers are not sent to a `share.streamlit.io` sign-in page.
+- **README:** the live URL is already recorded under **Live app** — update it if the app URL changes, and add the demo video URL under **Demo video** once recorded.
 
 ## Troubleshooting
 

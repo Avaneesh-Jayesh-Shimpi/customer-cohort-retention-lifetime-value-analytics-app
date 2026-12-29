@@ -15,14 +15,12 @@
 
 ## Live app and demo video
 
-**Status: both are prepared but blocked in the build environment.**
-
-| Deliverable | Status | Why / what is ready |
+| Deliverable | Status | Link / notes |
 |---|---|---|
-| **Live Streamlit app** | **Not deployed yet — blocked** | No GitHub remote push access or Streamlit Community Cloud account credentials were available here. The repo is deployment-ready; follow [docs/deployment.md](docs/deployment.md). Placeholder URL: `https://<your-app>.streamlit.app`. |
-| **2-minute demo video** | **Not recorded yet — blocked** | Requires screen recording / voice-over assets. A complete timed shot list and voiceover script is ready in [docs/demo_video_script.md](docs/demo_video_script.md). Placeholder: `https://<your-video-link>`. |
+| **Live Streamlit app** | **Deployed on Streamlit Community Cloud** | <https://customer-cohort-retention-lifetime-value-analytics-app-magu3eh.streamlit.app/> |
+| **2-minute demo video** | **Not recorded yet** | Requires screen recording / voice-over assets. A complete timed shot list and voiceover script is ready in [docs/demo_video_script.md](docs/demo_video_script.md). Placeholder: `https://<your-video-link>`. |
 
-Everything else runs locally today: `streamlit run app.py`, the executed notebook, cleaned data, exports and the test suite.
+You can also run everything locally: `streamlit run app.py`, the executed notebook, cleaned data, exports and the test suite.
 
 ## The problem
 
@@ -302,7 +300,7 @@ The notebook writes reproducible exports to `data/exports/`:
 
 ## Deployment
 
-The project is ready for **Streamlit Community Cloud**; no secrets are required and `requirements.txt` contains only runtime dependencies. Step-by-step instructions, smoke-test checklist and troubleshooting are in [docs/deployment.md](docs/deployment.md). In brief: push the repo to GitHub, create a Streamlit Cloud app pointing at `app.py` on the `main` branch, deploy, then replace the placeholder live URL at the top of this README. The GitHub Actions workflow in `.github/workflows/tests.yml` runs the test suite on pushes and pull requests.
+The app is live on **Streamlit Community Cloud**: <https://customer-cohort-retention-lifetime-value-analytics-app-magu3eh.streamlit.app/> (main file path `app.py`, no secrets required, `requirements.txt` contains only runtime dependencies). Step-by-step instructions, the smoke-test checklist and troubleshooting for redeploying are in [docs/deployment.md](docs/deployment.md). The GitHub Actions workflow in `.github/workflows/tests.yml` runs the test suite on pushes and pull requests.
 
 ## Limitations
 
