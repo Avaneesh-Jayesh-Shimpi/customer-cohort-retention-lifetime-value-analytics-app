@@ -2,13 +2,15 @@
 
 from __future__ import annotations
 
+import re
 from datetime import date
 from pathlib import Path
 
 import pytest
 from streamlit.testing.v1 import AppTest
 
-APP_PATH = Path(__file__).resolve().parents[1] / "app.py"
+ROOT = Path(__file__).resolve().parents[1]
+APP_PATH = ROOT / "app.py"
 
 
 def new_app() -> AppTest:
@@ -27,6 +29,15 @@ def set_dates(at: AppTest, start: date, end: date) -> None:
     at.date_input(key="end_date").set_value(end)
     at.run()
     assert not at.exception
+
+
+def test_sidebar_expand_control_stays_available_when_collapsed():
+    """The Streamlit toolbar hosts the expand-sidebar button; keep it mounted."""
+    css = (ROOT / "assets" / "styles.css").read_text(encoding="utf-8")
+    compact = re.sub(r"\s+", " ", css)
+    toolbar_rule = re.search(r'\[data-testid="stToolbar"\]\s*\{([^}]*)\}', compact)
+    assert toolbar_rule is None or "display: none" not in toolbar_rule.group(1)
+    assert '[data-testid="stExpandSidebarButton"]' in css
 
 
 # ---------------------------------------------------------------------------
