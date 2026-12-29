@@ -1,0 +1,34 @@
+{
+  "source": "online+retail+ii.zip",
+  "source_sheets": [
+    "Year 2009-2010",
+    "Year 2010-2011"
+  ],
+  "sheet_rows": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "raw_rows": 1067371,
+  "duplicates_removed": 34335,
+  "invalid_rows_removed": 0,
+  "cancelled_invoices_removed": 19104,
+  "missing_customer_ids_removed": 234437,
+  "nonpositive_quantity_removed": 0,
+  "nonpositive_price_removed": 70,
+  "clean_rows": 779425,
+  "invoices": 36969,
+  "customers": 5878,
+  "countries": 41,
+  "date_min": "2009-12-01",
+  "date_max": "2011-12-09",
+  "total_revenue": 17374804.27,
+  "rules": [
+    "Remove exact duplicate rows across both yearly sheets.",
+    "Drop records with missing/unparseable invoice, date, quantity, price or country.",
+    "Remove cancelled invoices (invoice numbers starting with C).",
+    "Remove rows with a missing Customer ID.",
+    "Remove rows with quantity <= 0.",
+    "Remove rows with price <= 0."
+  ],
+  "generated_at_utc": "2026-12-29T06:53:19+00:00"
+}

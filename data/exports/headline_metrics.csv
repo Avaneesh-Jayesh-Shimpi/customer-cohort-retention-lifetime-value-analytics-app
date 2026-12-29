@@ -1,0 +1,10 @@
+Metric,Value,Definition
+Customers,5878.0,Unique cleaned customers
+Cleaned orders,36969.0,Unique cleaned invoices
+Revenue (GBP),17374804.25,Sum of cleaned order revenue
+Historical LTV (GBP),2955.9040915277305,All observed revenue / customers (not predictive)
+AOV (GBP),469.98307365630666,Revenue / orders
+Orders per customer,6.289384144266758,Purchase frequency
+Repeat rate,0.7238856753997959,Share of customers with 2+ orders
+Month-1 retention,0.23145299145299145,"1,354 of 5,850 customers across 24 cohorts"
+Month-2 retention,0.23272663014666903,"1,317 of 5,659 customers across 23 cohorts"

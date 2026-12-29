@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw data (download with scripts/build_data.py or place the UCI archive here)
+*.zip
+data/raw/
+online+retail+ii.zip
+online_retail_II.xlsx
+
+# Streamlit secrets and local config
+.streamlit/secrets.toml
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
